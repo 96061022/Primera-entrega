@@ -1,0 +1,26 @@
+
+.product-hero {
+    padding: 2rem 0;
+}
+
+.reserva{
+    color: rgb(22, 8, 129);
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 1rem;  
+
+    
+}
+.reserva:hover{
+    text-decoration: underline;
+}
+.im-reserva:hover{
+    cursor: pointer;
+    border: 3px solid rgb(247, 246, 255);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+
+
+}

@@ -1,0 +1,57 @@
+.image-cell img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+
+}
+
+.description-cell{
+    display: table-cell;
+
+    p {
+        margin-bottom: 0; 
+    }
+}
+.name-cell{
+    width: 200px;
+   
+}
+.date-cell{
+    width: 100px;
+   
+}
+
+.admin-table {
+    tbody td {
+        vertical-align: middle;
+    }
+}
+
+.admin-table thead th{
+    background-color: rgba(20, 125, 126, 0.564);
+    color: rgb(2, 41, 39);
+    vertical-align: middle;
+}
+
+
+.admin-table  tbody tr:nth-child(even) td {
+  background-color: rgba(217, 255, 247, 0.658);
+}
+.actions-cell {
+    
+
+    .wrapper{
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+
+        .btn {
+            width: 30px;
+            padding: 4px 0px;
+            border-radius: 0;
+        }
+        
+
+    }   
+}
